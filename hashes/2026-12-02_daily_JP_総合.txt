@@ -1,0 +1,2 @@
+# AI Investment League 総合 2026-12-02 JP
+0bc85dcbef6cf3b1724dad45755fcb67b7823c95f0c76a956525e820917ad167  decisions/2026-12-02/JP/総合.json  on_time=True
