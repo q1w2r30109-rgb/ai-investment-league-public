@@ -1,0 +1,7 @@
+# AI Investment League weekly W10 
+# published_at 2026-12-13T09:42:38+09:00
+38d83c5f63f7cef4862a3ebbd77fc23821421e08298df713841f6c9688ab79a6  weekly/W10/Codex.json  on_time=True
+f0809b9255ff1841124a37a672ebcc309c734a88e1b83748f8ebe6915a1ec51f  weekly/W10/Claude_Code.json  on_time=True
+66ee9417a0a1e1ed21d9d0f8c55fa3245107f7dcce53369cd8a3ad083be98fff  weekly/W10/Grok.json  on_time=True
+ec02843afb05d01a908d7e44e5607ec6adb29b19859b20da639f3d160e384de3  weekly/W10/Gemini.json  on_time=True
+combined 9c6429cbbf7ad6d48d34aad71d57e785751dfce31f5f70eb5e7ec7ff9e9fe0c1
