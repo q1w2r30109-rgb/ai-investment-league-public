@@ -1,0 +1,7 @@
+# AI Investment League daily 2026-12-16 US
+# published_at 2026-12-16T21:48:26+09:00
+89c864cbe1e284d3ba989741bb5eb41a8df63c5f661ac1d0b7bfb0b09b4f8132  decisions/2026-12-16/US/Codex.json  on_time=True
+b398d9fc473e2566c4c703f1a1ae4a1a08b88af2b91f684d2035f8381be54a82  decisions/2026-12-16/US/Claude_Code.json  on_time=True
+9c2f7549cbfaa1598e5ea16e96f8b82801c8572349f7b2403ada55c86382ee34  decisions/2026-12-16/US/Grok.json  on_time=True
+fffb457fe166c66ad5638d0a61980f10e6ff93b0ba6602151adcf9d1afb8aaf1  decisions/2026-12-16/US/Gemini.json  on_time=True
+combined 5ca2be7d5571cfd77c0fb7ba28200d8adb6fb9017ee53a6285b24e610a256b0a
